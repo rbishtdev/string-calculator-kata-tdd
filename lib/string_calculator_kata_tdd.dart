@@ -2,14 +2,14 @@ class StringCalculator {
   int add(String number) {
     if(number.isEmpty) return 0;
 
-    List<String> parts = _extractDelimiter(number);
+    List<String> numbers = _extractNumber(number);
 
-    return parts
+    return numbers
           .map(int.parse)
           .fold(0, (sum, value) => sum + value);
   }
 
-  List<String> _extractDelimiter(String number) {
+  List<String> _extractNumber(String number) {
     String delimiterPattern = r'[,\n]';
 
     if (number.startsWith('//')) {
@@ -19,8 +19,7 @@ class StringCalculator {
       number = parts[1];
     }
 
-    final parts = number.split(RegExp(delimiterPattern));
-    return parts;
+    return number.split(RegExp(delimiterPattern));
   }
 }
 
