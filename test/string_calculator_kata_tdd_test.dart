@@ -31,4 +31,8 @@ void main() {
   test('supports new lines between numbers', () {
     expect(calculator.add('1\n2,3,4\n5'), 15);
   });
+
+  test('supports different delimiter', () {
+    expect(calculator.add('//;\n1;2;5'), 8);
+  });
 }
