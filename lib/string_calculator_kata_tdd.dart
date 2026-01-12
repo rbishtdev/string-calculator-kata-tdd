@@ -12,7 +12,8 @@ class StringCalculator {
 
     return numbers
           .map(int.parse)
-          .fold(0, (sum, value) => sum + value);
+        .where((n) => n <= 1000)
+        .fold(0, (sum, value) => sum + value);
   }
 
   List<String> _extractNumber(String number) {
