@@ -16,4 +16,9 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add('1,3'), 4);
   });
+
+  test('supports multiple numbers', () {
+    final calculator = StringCalculator();
+    expect(calculator.add('1,2,3,4,5,6,7,8,9,10'), 55);
+  });
 }
