@@ -4,6 +4,11 @@ class StringCalculator {
 
     List<String> numbers = _extractNumber(number);
 
+    final negatives = numbers.where((n) => int.parse(n) < 0).toList();
+    if (negatives.isNotEmpty) {
+      throw Exception('negative numbers not allowed ${negatives.join(',')}');
+    }
+
     return numbers
           .map(int.parse)
           .fold(0, (sum, value) => sum + value);
