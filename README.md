@@ -1,6 +1,6 @@
 # String Calculator Kata(TDD)
 
-This project is an implementation of the **String Calculator kata** using **Test-Driven Development (TDD)** in Dart.
+- This project is an implementation of the **String Calculator kata** using **Test-Driven Development (TDD)** in Dart.
 
 ---
 
@@ -83,21 +83,21 @@ Test-Driven Development helps you:
 ## Usage Examples
 
 
-final calculator = StringCalculator();
-
-calculator.add("");                 // 0
-calculator.add("5");                // 5
-calculator.add("1,3");              // 4
-calculator.add("1,2,3,4,5,6,7,8,9,10"); // 55
-calculator.add("1\n2,3,4\n5");      // 15
-calculator.add("//;\n1;2;5");       // 8
-calculator.add("2,3,1001,1000");    // 1005
-
-try {
-calculator.add("1,-2,3");
-} catch (_) {
-// exception expected for negative numbers
-}
+- final calculator = StringCalculator();
+- 
+- calculator.add("");                 // 0
+- calculator.add("5");                // 5
+- calculator.add("1,3");              // 4
+- calculator.add("1,2,3,4,5,6,7,8,9,10"); // 55
+- calculator.add("1\n2,3,4\n5");      // 15
+- calculator.add("//;\n1;2;5");       // 8
+- calculator.add("2,3,1001,1000");    // 1005
+- 
+- try {
+- calculator.add("1,-2,3");
+- } catch (_) {
+- // exception expected for negative numbers
+- }
 
 ---
 
@@ -120,29 +120,29 @@ This project follows the Red–Green–Refactor cycle:
 
 While commits are labeled using conventional `test:` and `feat:` prefixes, each test commit precedes its corresponding implementation commit, demonstrating strict test-first development.
 
-Initial commit
-chore: initial dart project setup
-test: add returns 0 for empty string
-feat: return 0 for empty string
-test: add support single number
-feat: handle single number input
-test: add supports two comma-separated numbers
-feat: supports two comma-separated numbers
-test: add supports multiple comma-separated numbers
-feat: supports multiple comma-separated numbers
-test: add support \n new lines between numbers
-feat: support \n new lines between numbers
-test: add parse different delimiter
-feat: parse different delimiter
-test: add handle exception for negative numbers
-feat: handle exception for negative numbers
-test: add ignore numbers greater than 1000
-feat: ignore numbers greater than 1000
-refactor: avoid double parsing
-refactor: extract delimiter parsing into method
-refactor: method name and style
-refactor: remove duplicate test
-chore: add usage examples in main file
+- Initial commit
+- chore: initial dart project setup
+- test: add returns 0 for empty string
+- feat: return 0 for empty string
+- test: add support single number
+- feat: handle single number input
+- test: add supports two comma-separated numbers
+- feat: supports two comma-separated numbers
+- test: add supports multiple comma-separated numbers
+- feat: supports multiple comma-separated numbers
+- test: add support \n new lines between numbers
+- feat: support \n new lines between numbers
+- test: add parse different delimiter
+- feat: parse different delimiter
+- test: add handle exception for negative numbers
+- feat: handle exception for negative numbers
+- test: add ignore numbers greater than 1000
+- feat: ignore numbers greater than 1000
+- refactor: avoid double parsing
+- refactor: extract delimiter parsing into method
+- refactor: method name and style
+- refactor: remove duplicate test
+- chore: add usage examples in main file
 
 ![Git Commit History](screenshots/git_history.png)
 
@@ -168,7 +168,7 @@ chore: add usage examples in main file
 
 ## Running Tests
 
-Run the tests using:
+- Run the tests using:
 
 ```bash
 dart test
