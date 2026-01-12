@@ -6,4 +6,9 @@ void main() {
     final calculator = StringCalculator();
     expect(calculator.add(''), 0);
   });
+
+  test('returns the number itself for single input', () {
+    final calculator = StringCalculator();
+    expect(calculator.add('5'), 5);
+  });
 }
