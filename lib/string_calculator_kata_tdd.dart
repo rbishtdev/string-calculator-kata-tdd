@@ -3,8 +3,9 @@ class StringCalculator {
     if(number.isEmpty) return 0;
 
     List<String> numbers = _extractNumber(number);
+    final values = numbers.map(int.parse).toList();
 
-    final negatives = numbers.where((n) => int.parse(n) < 0).toList();
+    final negatives = values.where((n) => n < 0).toList();
     if (negatives.isNotEmpty) {
       throw Exception('negative numbers not allowed ${negatives.join(',')}');
     }
