@@ -12,10 +12,6 @@ void main() {
     expect(calculator.add(''), 0);
   });
 
-  test('returns 0 for empty string', () {
-    expect(calculator.add(''), 0);
-  });
-
   test('returns the number itself for single input', () {
     expect(calculator.add('5'), 5);
   });
