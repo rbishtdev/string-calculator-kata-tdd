@@ -1,2 +1,2 @@
-# string-calculator-kata-tdd
-String Calculator Kata implemented using Test Driven Development (TDD), following clean code and refactoring practices.
+A sample command-line application with an entrypoint in `bin/`, library code
+in `lib/`, and example unit test in `test/`.
